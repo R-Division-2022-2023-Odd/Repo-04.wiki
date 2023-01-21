@@ -15,5 +15,6 @@ Spring|Metal|1|-|
 
 ### FLOW CHART
 
+![FLOW CHART EE](https://user-images.githubusercontent.com/120119527/213864952-f30154c7-e92f-48db-871c-99c5b69d94e3.png)
 
 
