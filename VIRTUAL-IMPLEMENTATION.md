@@ -13,10 +13,7 @@ Stepper motor|-|2|
 Spring|Metal|1|-|
 
 
-
-
-
-
+### FLOW CHART
 
 
 
