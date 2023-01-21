@@ -1,7 +1,7 @@
 ### 3D MODELLING
 
 ### CIRCUIT DIAGRAM
-![image](https://user-images.githubusercontent.com/120175926/213671576-133ead9f-08ec-4e1e-bf15-eb36d73f6d41.png)
+![image](https://user-images.githubusercontent.com/120175926/213843065-d2cb0830-a6f5-4e3d-b5a9-4e4db479ba04.png)
 
 ### BILL OF MATERIALS
 |Part Name|Material with which the part is made up of|Quantity required|Fabrication process if needed|
