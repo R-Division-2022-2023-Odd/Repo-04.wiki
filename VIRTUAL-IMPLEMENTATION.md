@@ -8,6 +8,10 @@
 
 ## sub-system 03
 ![Screenshot (9)](https://user-images.githubusercontent.com/120176752/213912946-7777a0b8-51ea-4c32-80ba-4bf6c12472ec.png)
+## sub-system 04
+![Screenshot (10)](https://user-images.githubusercontent.com/120176752/213917883-19c4f700-0e30-4d97-b304-b728c9b0c284.png)
+## sub-system 05
+![Screenshot (11)](https://user-images.githubusercontent.com/120176752/213918157-094e4e1e-58d1-4e25-9a21-30e1a399f2f9.png)
 
 
 
