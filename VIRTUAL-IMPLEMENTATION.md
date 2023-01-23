@@ -22,11 +22,18 @@
 ### BILL OF MATERIALS
 |Part Name|Material with which the part is made up of|Quantity required|Fabrication process if needed|
 |---------|------------------------------------------|-----------------|-----------------------------|
-Base|Wooden sheet|1|-|
+Base|Foam board|1|Cutting|
 LCD display|-|1|-|
+Arduino Mega 2560|-|1|-|
+Spring|Metal|1|-|
+Buzzer|-|1|-|
+LED lights|-|1|-|
+IR Sensor|-|1|-|
+Screws|metal|20|-|
 Servo motor|-|1|-|
 Stepper motor|-|2|
 Spring|Metal|1|-|
+
 
 
 ### FLOW CHART
